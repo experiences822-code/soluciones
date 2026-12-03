@@ -1,0 +1,13 @@
+ADAPTA SOLUCIONES — Web responsive, composición de portada aprobada
+
+Abrir index.html en navegador. La primera pantalla conserva la entrada circular actual y el logotipo clicable.
+Al entrar aparece la portada en composición lateral inspirada en la referencia del cliente: panel de marca,
+navegación, mensaje principal, fotografía protagonista, galería vertical de trabajos, franja de servicios
+y un único botón de contacto por WhatsApp (+57 313 294 4212).
+El catálogo completo sigue en su sección propia; sus imágenes son las referencias compartidas por el cliente.
+Los fondos generados son ambientación visual y no se presentan como proyectos ejecutados por ADAPTA.
+La web es responsive. El panel de administración/Supabase no está conectado en esta entrega.
+
+Crédito al pie: Diseñado y desarrollado por ECO.EXPERIENCES · LABORATORIO CREATIVO.
+
+El botón principal muestra el logotipo de WhatsApp y abre el chat de ADAPTA SOLUCIONES al número +57 313 294 4212.
